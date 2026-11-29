@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Sorting
@@ -373,4 +374,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
