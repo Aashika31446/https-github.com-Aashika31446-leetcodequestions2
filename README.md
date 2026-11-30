@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0835-image-overlap) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1267-count-servers-that-communicate](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1480-running-sum-of-1d-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1096-brace-expansion-ii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -378,4 +380,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/2076-process-restricted-friend-requests) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
