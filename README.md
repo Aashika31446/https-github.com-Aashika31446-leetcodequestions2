@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0240-search-a-2d-matrix-ii) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1201-ugly-number-iii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0002-add-two-numbers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Sliding Window
@@ -384,4 +387,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1357-apply-discount-every-n-orders) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
