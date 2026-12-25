@@ -196,12 +196,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1096-brace-expansion-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1992-find-all-groups-of-farmland) |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0002-add-two-numbers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -269,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Aashika31446/https-github.com-Aashika31446-leetcodequestions2/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
